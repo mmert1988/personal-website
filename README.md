@@ -13,16 +13,14 @@ Plain static HTML and CSS, no build step.
 - `sitemap.xml`, `robots.txt`: for search engines (URLs use https://mehmedmert.com)
 - `CNAME`: custom domain for GitHub Pages (other hosts ignore it)
 
-## Still to fill in
+## Legal pages
 
-- Privacy page (`*/privacy.html`): hosting provider with address, and how many days server logs are kept
-
-The imprint and privacy texts are drafts; have them checked before going live.
+Imprint and privacy texts are drafts written for hosting at STRATO; have them checked before going live, and make sure the data processing agreement (AVV) with STRATO is in place (customer login → Kundendaten → Auftragsverarbeitung; included automatically for contracts since 18 July 2022).
 
 ## Deploying to mehmedmert.com
 
-**Option A: Strato webspace.** Upload everything except `README.md`, `CNAME` and `.git` to the webspace root by SFTP, and switch on the SSL certificate for the domain in the Strato customer area.
+**Strato webspace (current choice).** Upload everything except `README.md`, `CNAME` and `.git` to the webspace root by SFTP, and switch on the SSL certificate for the domain in the Strato customer area.
 
-**Option B: GitHub Pages.** Needs a public repo (or a paid GitHub plan). Settings → Pages → deploy from branch `main`, folder `/ (root)`, custom domain `mehmedmert.com`, then tick "Enforce HTTPS". In Strato's DNS settings for the domain:
+**Alternative: GitHub Pages.** If you switch, update the hosting section of the privacy pages. Needs a public repo (or a paid GitHub plan). Settings → Pages → deploy from branch `main`, folder `/ (root)`, custom domain `mehmedmert.com`, then tick "Enforce HTTPS". In Strato's DNS settings for the domain:
 - `A` records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
 - `CNAME` for `www`: `mmert1988.github.io`

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mehmed Mert · Senior Mobile Developer</title>
+<meta name="claude:search" content="A personal portfolio website for a mobile app developer, in English, German, Turkish and Bulgarian. Visitors read about services, products, work experience and skills, and can get in touch. Bold editorial look with a blue services band and large display type, like a freelancer or studio landing page.">
+<meta name="description" content="Mehmed Mert, Senior Mobile Developer (Android, Kotlin, Flutter) in Dortmund.">
+<link rel="alternate" hreflang="en" href="en/index.html"><link rel="alternate" hreflang="de" href="de/index.html">
+<link rel="alternate" hreflang="tr" href="tr/index.html"><link rel="alternate" hreflang="bg" href="bg/index.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+(function () {
+  var ok = ['en', 'de', 'tr', 'bg'], pick = 'en';
+  var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'en'];
+  for (var i = 0; i < list.length; i++) { var c = String(list[i]).slice(0, 2).toLowerCase(); if (ok.indexOf(c) > -1) { pick = c; break; } }
+  location.replace(pick + '/index.html');
+})();
+</script>
+</head>
+<body>
+<main class="wrap chooser">
+<p class="brand">MEHMED MERT</p>
+<p class="langs big-langs"><a class="lang" href="en/index.html" lang="en">English</a><a class="lang" href="de/index.html" lang="de">Deutsch</a><a class="lang" href="tr/index.html" lang="tr">Türkçe</a><a class="lang" href="bg/index.html" lang="bg">Български</a></p>
+</main>
+</body>
+</html>

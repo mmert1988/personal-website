@@ -15,7 +15,7 @@ Plain static HTML and CSS, no build step.
 
 ## Still to fill in
 
-- Imprint (`*/imprint.html`): street and postcode, phone, VAT ID (or remove that line)
+- Imprint (`*/imprint.html`): street and postcode (an address where you can actually receive post; not a PO box)
 - Privacy page (`*/privacy.html`): hosting provider with address, and how many days server logs are kept
 
 The imprint and privacy texts are drafts; have them checked before going live.

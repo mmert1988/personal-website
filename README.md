@@ -15,12 +15,15 @@ Plain static HTML and CSS, no build step.
 
 ## Legal pages
 
-Imprint and privacy texts are drafts written for hosting at STRATO; have them checked before going live, and make sure the data processing agreement (AVV) with STRATO is in place (customer login → Kundendaten → Auftragsverarbeitung; included automatically for contracts since 18 July 2022).
+Imprint and privacy texts are drafts written for hosting on GitHub Pages; have them checked before going live.
 
-## Deploying to mehmedmert.com
+## Deployment
 
-**Strato webspace (current choice).** Upload everything except `README.md`, `CNAME` and `.git` to the webspace root by SFTP, and switch on the SSL certificate for the domain in the Strato customer area.
+Served by GitHub Pages from branch `main`, folder `/ (root)`, with custom domain `mehmedmert.com` (see `CNAME`). Every push to `main` updates the live site.
 
-**Alternative: GitHub Pages.** If you switch, update the hosting section of the privacy pages. Needs a public repo (or a paid GitHub plan). Settings → Pages → deploy from branch `main`, folder `/ (root)`, custom domain `mehmedmert.com`, then tick "Enforce HTTPS". In Strato's DNS settings for the domain:
+DNS at the domain registrar (Strato):
 - `A` records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+- optional `AAAA` records for `@`: 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153
 - `CNAME` for `www`: `mmert1988.github.io`
+
+Once DNS works, tick "Enforce HTTPS" under Settings → Pages.
